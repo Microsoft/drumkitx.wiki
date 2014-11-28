@@ -16,7 +16,7 @@ Download the application solution source code and open the `DrumkitX.sln` file i
 
 DrumkitX is a port from Drumkit XNA, displaying a traditional drumset for the user to play with.  You can record your beats and play them back later. It is also possible to play the drums on top of your last recording. DrumkitX has support for multipoint touch, just like Drumkit XNA.
 
-![Screenshot](doc/dxdk-drumming-view.2.png?raw=true)
+![Screenshot](https://github.com/Microsoft/drumkitx/raw/master/doc/dxdk-drumming-view.2.png)
 
 ## Implementation
 
@@ -24,7 +24,7 @@ DrumkitX is a port from Drumkit XNA, displaying a traditional drumset for the us
 
 The basic structure of DrumkitX was generated with the *[Windows Phone XAML and Direct3D App](http://msdn.microsoft.com/en-us/library/windowsphone/develop/jj207012(v=vs.105).aspx)* wizard in Visual Studio. The following diagram is a high-level overview of the architecture:
 
-![Overview](doc/DrumkitX_Overview.png?raw=true)
+![Overview](https://github.com/Microsoft/drumkitx/raw/master/doc/DrumkitX_Overview.png)
 
 `DrumkitX` is the managed component part of the solution. It is structured like a regular XAML app with pages and C# code-behind classes. In the XAML and Direct3D App template, the Direct3D content is rendered onto a `DrawingSurface` control that is laid out in regular XAML like any other interface element.
 
@@ -36,7 +36,7 @@ The native component uses the [http://directxtk.codeplex.com/ DirectX Toolkit] t
 
 The following diagram represents a more detailed view:
 
-![Detailed architecture view](doc/DrumkitX_Detail_View.png?raw=true)
+![Detailed architecture view](https://github.com/Microsoft/drumkitx/raw/master/doc/DrumkitX_Detail_View.png)
 
 The main page has a `DrawingSurface` control, and sets a `Direct3DInterop` instance to be its content provider, wrapped in a `Direct3DContentProvider` instance. `Direct3DInterop` acts as a bridge between the managed and native worlds, relaying user input and device events as needed to the native parts. It has methods for starting and stopping the audio engine that get called when the app is activated or deactivated, and handlers for UI controls related to recording and playback of drum taps.
 
